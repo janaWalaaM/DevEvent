@@ -1,5 +1,5 @@
+import Image from "next/image";
 import Link from "next/link";
-
 interface Props {
   image: string;
   title: string;
@@ -11,8 +11,8 @@ interface Props {
 
 function EventCard({ title, image, slug, location, date, time }: Props) {
   return (
-    <Link href={"/events"} id="event-card">
-      <img
+    <Link href={`/events/${slug}`} id="event-card">
+      <Image
         src={image}
         alt={title}
         width={410}
